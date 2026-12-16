@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Taco Grande Concordia, Kansas</title>
+<meta name="description" content="Taco Grande in Concordia, Kansas. Tacos, sanchos, cheese blasts and nachos. Open daily on East 6th Street.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sun:#FFC93C; --navy:#1B2A4A; --salsa:#D7263D; --white:#FFFFFF; --cream-line:#F2B620;
+    --ink-soft:#3B4866;
+    --display:'Bowlby One', Impact, sans-serif;
+    --body:'Figtree', system-ui, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+  body{font-family:var(--body);color:var(--navy);background:var(--white);font-size:1.0625rem;line-height:1.55}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--salsa);outline-offset:3px;border-radius:4px}
+
+  .demo{background:var(--navy);color:#D9E0F0;font-size:.875rem;text-align:center;padding:.5rem 1rem}
+
+  /* top bar */
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem clamp(1.25rem,4vw,3rem);background:var(--sun)}
+  .brand{font-family:var(--display);font-size:1.35rem;text-decoration:none;letter-spacing:.01em}
+  .brand span{display:block;font-family:var(--body);font-weight:600;font-size:.85rem;letter-spacing:0;margin-top:-.2rem}
+  .call{display:inline-flex;align-items:center;gap:.5rem;background:var(--navy);color:var(--sun);text-decoration:none;font-weight:800;padding:.7rem 1.1rem;border-radius:999px;white-space:nowrap}
+  .call:hover{background:var(--salsa);color:var(--white)}
+
+  /* hero: the menu board */
+  .board{background:var(--sun);padding:clamp(1.5rem,5vw,4rem) clamp(1.25rem,4vw,3rem) clamp(2.5rem,6vw,5rem);display:grid;grid-template-columns:1fr minmax(260px,340px);gap:clamp(1.5rem,4vw,4rem);align-items:end;border-bottom:10px solid var(--salsa)}
+  .items{list-style:none;font-family:var(--display);line-height:.88;font-size:clamp(3rem,10.5vw,8.5rem);letter-spacing:-.01em}
+  .items li{display:block}
+  .items li:nth-child(2){color:var(--salsa)}
+  .items li:nth-child(4){color:var(--white);-webkit-text-stroke:3px var(--navy);paint-order:stroke fill}
+  .lede{margin-top:1.5rem;max-width:34ch;font-size:1.2rem;font-weight:600;color:var(--ink-soft)}
+
+  .status{background:var(--navy);color:var(--white);border-radius:22px;padding:1.5rem 1.5rem 1.6rem;box-shadow:8px 8px 0 var(--salsa)}
+  .light{display:flex;align-items:center;gap:.65rem;font-weight:800;font-size:1.35rem}
+  .dot{width:.9rem;height:.9rem;border-radius:50%;background:#7AD36B;box-shadow:0 0 0 4px rgba(122,211,107,.25)}
+  .closed .dot{background:#8C95A8;box-shadow:0 0 0 4px rgba(140,149,168,.25)}
+  .status p{margin-top:.4rem;color:#C9D1E3}
+  .status .addr{margin-top:1.1rem;padding-top:1.1rem;border-top:1px solid #33446A;color:var(--white);font-weight:600}
+  .status a.dir{display:inline-block;margin-top:.9rem;color:var(--sun);font-weight:800}
+
+  /* sections */
+  .wrap{max-width:1120px;margin:0 auto;padding:clamp(3rem,7vw,5.5rem) clamp(1.25rem,4vw,3rem)}
+  h2{font-family:var(--display);font-size:clamp(2rem,4.5vw,3.1rem);line-height:1;margin-bottom:.6rem;font-weight:400}
+  .intro{max-width:60ch;color:var(--ink-soft);margin-bottom:2.5rem}
+
+  .menu{display:grid;grid-template-columns:repeat(2,1fr);gap:0 3rem}
+  .dish{padding:1.15rem 0;border-bottom:2px dashed #D6DBE6}
+  .dish h3{font-weight:800;font-size:1.25rem}
+  .dish p{color:var(--ink-soft);max-width:44ch}
+  .note{margin-top:1.75rem;font-size:.95rem;color:var(--ink-soft)}
+
+  .specials{background:var(--salsa);color:var(--white)}
+  .specials .wrap{display:grid;grid-template-columns:auto 1fr;gap:2rem 3rem;align-items:center}
+  .days{display:flex;gap:.75rem}
+  .day{font-family:var(--display);background:var(--white);color:var(--salsa);width:6.5rem;height:6.5rem;border-radius:50%;display:grid;place-items:center;font-size:1.35rem;transform:rotate(-6deg)}
+  .day:nth-child(2){transform:rotate(5deg);background:var(--sun);color:var(--navy)}
+  .specials p{max-width:46ch;font-size:1.15rem}
+  .specials h2{color:var(--white)}
+
+  .truck{background:var(--navy);color:var(--white)}
+  .truck p{max-width:56ch;color:#C9D1E3}
+  .truck h2{color:var(--sun)}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+  table{width:100%;border-collapse:collapse}
+  td{padding:.7rem 0;border-bottom:1px solid #E3E7EF}
+  td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+  tr.today td{font-weight:800;color:var(--salsa)}
+  .contact p{margin-bottom:1rem}
+  .contact strong{display:block;font-size:.9rem;color:var(--ink-soft);font-weight:600}
+  .map{margin-top:1.25rem;border-radius:18px;overflow:hidden;height:250px;border:3px solid var(--navy)}
+  .map iframe{width:100%;height:100%;border:0}
+
+  footer{background:var(--sun);text-align:center;padding:2.5rem 1.25rem;font-weight:600}
+  footer .brand{display:block;margin-bottom:.3rem}
+
+  @media (max-width:820px){
+    .board{grid-template-columns:1fr}
+    .menu,.visit{grid-template-columns:1fr}
+    .specials .wrap{grid-template-columns:1fr}
+    .items li:nth-child(4){-webkit-text-stroke:2px var(--navy)}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo">Concept website prepared as a proposal for Taco Grande Concordia. Not the restaurant's official site.</div>
+
+<header class="bar">
+  <a class="brand" href="#">Taco Grande<span>Concordia, Kansas</span></a>
+  <a class="call" href="tel:+17852624000">Call (785) 262-4000</a>
+</header>
+
+<section class="board" aria-label="Taco Grande">
+  <div>
+    <h1 class="visually-hidden" style="position:absolute;left:-9999px">Taco Grande Concordia</h1>
+    <ul class="items" aria-label="Favorites">
+      <li>Tacos</li>
+      <li>Sanchos</li>
+      <li>Cheese blasts</li>
+      <li>Nachos</li>
+    </ul>
+    <p class="lede">Your local taco shop on East 6th Street. Eat in or grab it to go.</p>
+  </div>
+
+  <aside class="status" id="status" aria-live="polite">
+    <div class="light"><span class="dot" aria-hidden="true"></span><span id="state">Open daily</span></div>
+    <p id="detail">Mon to Sat 11 AM to 8 PM, Sun 11 AM to 2 PM</p>
+    <p class="addr">1421 E 6th Street Trafficway<br>Concordia, KS 66901</p>
+    <a class="dir" href="https://www.google.com/maps/search/?api=1&query=Taco+Grande+1421+E+6th+Street+Trafficway+Concordia+KS">Get directions</a>
+  </aside>
+</section>
+
+<section class="wrap" id="menu">
+  <h2>What people order</h2>
+  <p class="intro">The dishes our guests mention most.</p>
+  <div class="menu">
+    <div class="dish"><h3>Tacos</h3><p>Including the crazy taco.</p></div>
+    <div class="dish"><h3>Sanchos</h3></div>
+    <div class="dish"><h3>Cheese blasts</h3><p>Ask for extra hot sauce.</p></div>
+    <div class="dish"><h3>Nachos</h3><p>With beef and cheese.</p></div>
+    <div class="dish"><h3>Taco burgers</h3></div>
+    <div class="dish"><h3>Enchiladas</h3></div>
+  </div>
+  <p class="note">Full menu and prices coming soon. Call ahead for pickup.</p>
+</section>
+
+<section class="specials">
+  <div class="wrap">
+    <div class="days" aria-hidden="true"><span class="day">Tue</span><span class="day">Thu</span></div>
+    <div>
+      <h2>Specials on Tuesday and Thursday</h2>
+      <p>Two days a week there's a deal at the counter. Stop by or call to hear what's on.</p>
+    </div>
+  </div>
+</section>
+
+<section class="truck">
+  <div class="wrap">
+    <h2>We bring the trailer, too</h2>
+    <p>Keep an eye on our Facebook page for when the Taco Grande trailer is coming to an event or a town near you, like Salina.</p>
+  </div>
+</section>
+
+<section class="wrap" id="visit">
+  <h2>Hours and how to find us</h2>
+  <div class="visit">
+    <table aria-label="Opening hours">
+      <tbody id="hours">
+        <tr data-d="1"><td>Monday</td><td>11 AM to 8 PM</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>11 AM to 8 PM</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>11 AM to 8 PM</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>11 AM to 8 PM</td></tr>
+        <tr data-d="5"><td>Friday</td><td>11 AM to 8 PM</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>11 AM to 8 PM</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>11 AM to 2 PM</td></tr>
+      </tbody>
+    </table>
+    <div class="contact">
+      <p><strong>Address</strong>1421 E 6th Street Trafficway, Concordia, KS 66901</p>
+      <p><strong>Phone</strong><a href="tel:+17852624000">(785) 262-4000</a></p>
+      <p><strong>Email</strong><a href="mailto:sallmillllc@gmail.com">sallmillllc@gmail.com</a></p>
+      <p><strong>Facebook</strong><a href="https://www.facebook.com/TacoGrandeConcordia">Taco Grande Concordia KS</a></p>
+      <div class="map"><iframe loading="lazy" title="Map showing Taco Grande in Concordia" src="https://www.google.com/maps?q=39.5723303,-97.6395831&z=15&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="brand">Taco Grande</span>
+  1421 E 6th Street Trafficway, Concordia, Kansas
+</footer>
+<div style="text-align:center;font:13px/1.4 system-ui,sans-serif;color:#666;background:#f4f4f4;padding:10px 16px">Website preview made by Mathias Bl&aelig;del. Not yet the official site of Taco Grande.</div>
+
+
+<script>
+(function(){
+  // Hours in Central Time: [open, close] in minutes, by weekday (0 = Sunday)
+  var H={0:[660,840],1:[660,1200],2:[660,1200],3:[660,1200],4:[660,1200],5:[660,1200],6:[660,1200]};
+  function fmt(m){var h=Math.floor(m/60),mm=m%60,ap=h>=12?'PM':'AM';h=h%12||12;return h+(mm?':'+String(mm).padStart(2,'0'):'')+' '+ap;}
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var get=function(t){return parts.find(function(p){return p.type===t}).value};
+    var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+    var d=map[get('weekday')], now=(parseInt(get('hour'),10)%24)*60+parseInt(get('minute'),10);
+    var row=document.querySelector('#hours tr[data-d="'+d+'"]'); if(row) row.className='today';
+    var s=document.getElementById('status'), st=document.getElementById('state'), de=document.getElementById('detail');
+    var t=H[d];
+    if(now>=t[0]&&now<t[1]){st.textContent='Open now';de.textContent='Closes at '+fmt(t[1])+' today';}
+    else{
+      s.classList.add('closed'); st.textContent='Closed right now';
+      if(now<t[0]){de.textContent='Opens today at '+fmt(t[0]);}
+      else{var n=(d+1)%7;de.textContent='Opens '+(n===0?'Sunday':'tomorrow')+' at '+fmt(H[n][0]);}
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
