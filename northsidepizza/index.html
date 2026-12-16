@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>North Side Pizza &amp; More, Belleville, Kansas</title>
+<meta name="description" content="Wood-fired pizza, sandwiches and salad bowls in Belleville, Kansas. Order online for pickup.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400;62..125,600;62..125,800;62..125,900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --fire:#E8572A; --ember:#F59A3C; --basil:#3F6B3A; --char:#2A2522; --flour:#FBF8F4; --stein:#C98A2B;
+    --sans:'Archivo', system-ui, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+  body{font-family:var(--sans);color:var(--char);background:var(--flour);font-size:1.0625rem;line-height:1.6}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--fire);outline-offset:3px;border-radius:4px}
+
+  .demo{background:var(--char);color:#E2D9D2;font-size:.875rem;text-align:center;padding:.5rem 1rem}
+
+  .bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem clamp(1.25rem,4vw,3rem);background:var(--flour)}
+  .name{font-weight:900;font-stretch:115%;font-size:1.25rem;text-decoration:none;letter-spacing:-.01em}
+  .name small{display:block;font-weight:600;font-stretch:100%;font-size:.85rem;color:#6E625A;letter-spacing:0}
+  .actions{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:flex-end}
+  .btn{display:inline-block;text-decoration:none;font-weight:800;padding:.7rem 1.1rem;border-radius:999px;white-space:nowrap}
+  .btn.order{background:var(--fire);color:#fff}
+  .btn.order:hover{background:#C9431B}
+  .btn.call{border:2px solid var(--char)}
+  .btn.call:hover{background:var(--char);color:var(--flour)}
+
+  /* hero: the oven mouth */
+  .hero{background:var(--char);color:var(--flour);padding:clamp(2rem,6vw,4.5rem) clamp(1.25rem,4vw,3rem) 0;overflow:hidden}
+  .hero-inner{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:end}
+  .hero-copy{padding-bottom:clamp(2.5rem,6vw,4.5rem)}
+  h1{font-weight:900;font-stretch:125%;font-size:clamp(2.8rem,7.5vw,6rem);line-height:.9;letter-spacing:-.02em}
+  h1 span{display:block;font-stretch:62%;font-weight:800;color:var(--ember);font-size:.55em;letter-spacing:0;margin-top:.3em}
+  .lede{margin-top:1.25rem;max-width:36ch;color:#D9CFC7;font-size:1.15rem}
+  .hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+  .hero .btn.call{border-color:var(--flour)}
+  .hero .btn.call:hover{background:var(--flour);color:var(--char)}
+
+  .oven{position:relative;aspect-ratio:1/1;max-width:440px;width:100%;justify-self:center;background:#4A403A;border-radius:50% 50% 0 0;padding:14% 14% 0;box-shadow:inset 0 0 0 10px #5A4E47}
+  .mouth{height:100%;border-radius:50% 50% 0 0;background:radial-gradient(ellipse at 50% 92%,#FFE2A8 0%,var(--ember) 22%,var(--fire) 45%,#6E1E0C 78%,#1A1210 100%);display:grid;place-items:end center;padding-bottom:12%}
+  .status{background:var(--char);color:var(--flour);border-radius:999px;padding:.5rem 1rem;font-weight:800;font-size:.95rem;text-align:center}
+  .status span{font-weight:400;color:#CFC4BB}
+
+  .wrap{max-width:1120px;margin:0 auto;padding:clamp(3rem,7vw,5.5rem) clamp(1.25rem,4vw,3rem)}
+  h2{font-weight:900;font-stretch:112%;font-size:clamp(2rem,4.5vw,3.1rem);line-height:1;letter-spacing:-.015em;margin-bottom:.8rem}
+  .sub{color:#5E534C;max-width:58ch;margin-bottom:2.25rem}
+
+  .menu{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
+  .menu h3{font-weight:800;font-stretch:110%;font-size:1.3rem;padding-bottom:.5rem;border-bottom:4px solid var(--fire);margin-bottom:.9rem}
+  .menu ul{list-style:none}
+  .menu li{padding:.35rem 0}
+  .menu .col:nth-child(2) h3{border-color:var(--basil)}
+  .menu .col:nth-child(3) h3{border-color:var(--stein)}
+
+  .steins{background:var(--basil);color:#F3F6EF}
+  .steins p{max-width:56ch;font-size:1.15rem}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+  table{width:100%;border-collapse:collapse}
+  td{padding:.7rem 0;border-bottom:1px solid #E6DDD5;vertical-align:top}
+  td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+  td.shut{color:#9A8E86}
+  tr.today td{font-weight:800}
+  .contact p{margin-bottom:1rem}
+  .contact strong{display:block;font-size:.9rem;color:#6E625A}
+  .map{margin-top:1.25rem;display:block;text-decoration:none;background:var(--char);color:var(--flour);border-radius:16px;padding:1.4rem}
+  .map b{display:block;font-weight:900;font-stretch:110%;font-size:1.3rem;color:var(--ember)}
+  .map em{display:block;margin-top:.4rem;font-style:normal;font-weight:800;text-decoration:underline}
+
+  footer{background:var(--char);color:var(--flour);text-align:center;padding:2.5rem 1.25rem}
+  footer .name{display:block;margin-bottom:.3rem}
+
+  @media (max-width:820px){
+    .hero-inner,.visit{grid-template-columns:1fr}
+    .menu{grid-template-columns:1fr}
+    .bar .btn.call{display:none}
+    .hero-copy{padding-bottom:1rem}
+    .oven{max-width:320px}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo">Concept website prepared as a proposal for North Side Pizza &amp; More. Not the restaurant's official site.</div>
+
+<header class="bar">
+  <a class="name" href="#">North Side Pizza &amp; More<small>Belleville, Kansas</small></a>
+  <div class="actions">
+    <a class="btn call" href="tel:+17855278000">(785) 527-8000</a>
+    <a class="btn order" href="https://north-side-pizza-more.square.site/">Order online</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <h1>Wood-fired pizza<span>Sandwiches and salad bowls, too</span></h1>
+      <p class="lede">Baked in our brick oven in Belleville, with a crust that comes out with a crunch.</p>
+      <div class="hero-cta">
+        <a class="btn order" href="https://north-side-pizza-more.square.site/">Order for pickup</a>
+        <a class="btn call" href="tel:+17855278000">Call us</a>
+      </div>
+    </div>
+    <div class="oven" aria-hidden="false">
+      <div class="mouth"><p class="status" id="status" aria-live="polite"><strong id="state">Wed to Sun</strong> <span id="detail">see hours below</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="menu">
+  <h2>What comes out of the oven</h2>
+  <p class="sub">A few of the dishes our guests talk about. The full menu is on our order page.</p>
+  <div class="menu">
+    <div class="col">
+      <h3>Pizza</h3>
+      <ul><li>3 meat</li><li>BBQ chicken</li><li>Breadsticks</li></ul>
+    </div>
+    <div class="col">
+      <h3>Sandwiches and bowls</h3>
+      <ul><li>BBQ chicken and bacon sub</li><li>Salad bowls</li><li>Side salad</li></ul>
+    </div>
+    <div class="col">
+      <h3>And more</h3>
+      <ul><li>Alfredo pasta</li><li>Teriyaki wings</li><li>Mac with boneless wings</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="steins">
+  <div class="wrap">
+    <h2>Drinks come in vintage beer steins</h2>
+    <p>No plain pint glasses here. It's a small, family-run pizzeria, and the steins are part of what makes it ours.</p>
+  </div>
+</section>
+
+<section class="wrap" id="visit">
+  <h2>Hours and how to find us</h2>
+  <div class="visit">
+    <table aria-label="Opening hours">
+      <tbody id="hours">
+        <tr data-d="1"><td>Monday</td><td class="shut">Closed</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td class="shut">Closed</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>11 AM to 2 PM<br>5 to 9 PM</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>11 AM to 2 PM<br>5 to 9 PM</td></tr>
+        <tr data-d="5"><td>Friday</td><td>11 AM to 2 PM<br>5 to 9 PM</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>11 AM to 2 PM<br>5 to 9 PM</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>11 AM to 2 PM</td></tr>
+      </tbody>
+    </table>
+    <div class="contact">
+      <p><strong>Address</strong>1317 18th St, Belleville, KS 66935</p>
+      <p><strong>Phone</strong><a href="tel:+17855278000">(785) 527-8000</a></p>
+      <p><strong>Email</strong><a href="mailto:northside2022@yahoo.com">northside2022@yahoo.com</a></p>
+      <p><strong>Facebook</strong><a href="https://www.facebook.com/northside2022/">North Side Pizza &amp; More</a></p>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=North+Side+Pizza+and+More+1317+18th+St+Belleville+KS"><b>1317 18th St</b>Belleville, KS 66935<em>Open in Google Maps</em></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="name">North Side Pizza &amp; More</span>
+  1317 18th St, Belleville, Kansas
+</footer>
+<div style="text-align:center;font:13px/1.4 system-ui,sans-serif;color:#666;background:#f4f4f4;padding:10px 16px">Website preview made by Mathias Bl&aelig;del. Not yet the official site of North Side Pizza &amp; More.</div>
+
+
+<script>
+(function(){
+  var H={0:[[660,840]],3:[[660,840],[1020,1260]],4:[[660,840],[1020,1260]],5:[[660,840],[1020,1260]],6:[[660,840],[1020,1260]]};
+  var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  function fmt(m){var h=Math.floor(m/60),ap=h>=12?'PM':'AM';h=h%12||12;return h+' '+ap;}
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var g=function(t){return parts.find(function(p){return p.type===t}).value};
+    var d={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[g('weekday')];
+    var m=(parseInt(g('hour'),10)%24)*60+parseInt(g('minute'),10);
+    var row=document.querySelector('#hours tr[data-d="'+d+'"]'); if(row) row.className='today';
+    var st=document.getElementById('state'),de=document.getElementById('detail');
+    var today=H[d]||[], open=null, next=null;
+    today.forEach(function(w){if(m>=w[0]&&m<w[1])open=w; else if(m<w[0]&&!next)next=w;});
+    if(open){st.textContent='Oven is hot.';de.textContent='Open until '+fmt(open[1]);}
+    else if(next){st.textContent='Closed now.';de.textContent='Opens at '+fmt(next[0])+' today';}
+    else{for(var i=1;i<=7;i++){var n=(d+i)%7;if(H[n]){st.textContent='Closed now.';de.textContent='Opens '+(i===1?'tomorrow':days[n])+' at 11 AM';break;}}}
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
