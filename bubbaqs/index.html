@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Bubba Q's, Beloit, Kansas</title>
+<meta name="description" content="Small-town barbecue in Beloit, Kansas. Brisket, ribs, pulled pork, homemade sides and daily specials on West Main Street.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --slate:#20352D; --slate-2:#2C463C; --mustard:#E1A73A; --sauce:#A8321E;
+    --paper:#F3EBDD; --ink:#1E1A16; --chalk:#EFEDE6;
+    --wood:'Rye', Georgia, serif; --sans:'Libre Franklin', system-ui, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+  body{font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:1.0625rem;line-height:1.6}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--mustard);outline-offset:3px;border-radius:3px}
+
+  .demo{background:var(--ink);color:#D8D2C6;font-size:.875rem;text-align:center;padding:.5rem 1rem}
+
+  .bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem clamp(1.25rem,4vw,3rem);background:var(--slate);color:var(--chalk)}
+  .name{font-family:var(--wood);font-size:1.5rem;text-decoration:none;color:var(--mustard)}
+  .call{background:var(--mustard);color:var(--ink);text-decoration:none;font-weight:800;padding:.7rem 1.1rem;border-radius:6px;white-space:nowrap}
+  .call:hover{background:var(--chalk)}
+
+  /* hero: the chalkboard */
+  .board{background:radial-gradient(ellipse at 30% 20%,var(--slate-2),var(--slate) 70%);color:var(--chalk);padding:clamp(2rem,6vw,4.5rem) clamp(1.25rem,4vw,3rem) clamp(2.5rem,6vw,5rem);border-bottom:14px solid #5B3B22}
+  .board-inner{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+  h1{font-family:var(--wood);font-weight:400;font-size:clamp(3rem,8.5vw,6.5rem);line-height:.95;color:var(--mustard)}
+  .lede{margin-top:1.2rem;font-size:1.25rem;max-width:36ch;color:#D7DED8}
+  .status{margin-top:1.6rem;display:inline-flex;gap:.6rem;align-items:center;font-weight:800;background:rgba(0,0,0,.22);padding:.6rem 1rem;border-radius:6px}
+  .status .dot{width:.75rem;height:.75rem;border-radius:50%;background:#8FD07A}
+  .status.closed .dot{background:#9AA39E}
+  .status span.sub{font-weight:400;color:#C9D1CB}
+
+  .menu-board{list-style:none;border:2px solid rgba(239,237,230,.35);border-radius:10px;padding:1.4rem 1.6rem}
+  .menu-board li{display:flex;align-items:baseline;gap:.6rem;padding:.55rem 0;font-size:1.2rem}
+  .menu-board li::after{content:"";order:2;flex:1;border-bottom:2px dotted rgba(239,237,230,.4);transform:translateY(-.3rem)}
+  .menu-board b{order:1;font-family:var(--wood);font-weight:400;font-size:1.45rem}
+  .menu-board i{order:3;font-style:normal;color:var(--mustard);font-weight:600;font-size:1rem}
+
+  .wrap{max-width:1120px;margin:0 auto;padding:clamp(3rem,7vw,5.5rem) clamp(1.25rem,4vw,3rem)}
+  h2{font-family:var(--wood);font-weight:400;font-size:clamp(2rem,4.5vw,3rem);line-height:1.05;margin-bottom:.8rem;color:var(--sauce)}
+  .sub-h{max-width:60ch;margin-bottom:2rem;color:#4A4038}
+
+  .sides{display:flex;flex-wrap:wrap;gap:.7rem}
+  .sides span{background:var(--white,#fff);border:2px solid var(--ink);border-radius:999px;padding:.5rem 1.05rem;font-weight:600}
+
+  .sauce{background:var(--sauce);color:#FFF4EA}
+  .sauce .wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem 3rem;align-items:start}
+  .sauce h2{color:var(--mustard)}
+  .sauce p{max-width:46ch;font-size:1.12rem}
+
+  .specials p{max-width:60ch;font-size:1.12rem}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+  table{width:100%;border-collapse:collapse}
+  td{padding:.7rem 0;border-bottom:1px solid #D9CDB8}
+  td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+  td.shut{color:#8C8174}
+  tr.today td{font-weight:800}
+  .contact p{margin-bottom:1rem}
+  .contact strong{display:block;font-size:.9rem;color:#6B5E52}
+  .map{margin-top:1.25rem;display:block;text-decoration:none;background:var(--slate);color:var(--chalk);border-radius:10px;padding:1.4rem}
+  .map b{display:block;font-family:var(--wood);font-weight:400;font-size:1.4rem;color:var(--mustard)}
+  .map em{display:block;margin-top:.4rem;font-style:normal;font-weight:800;text-decoration:underline}
+  .map:hover{background:var(--slate-2)}
+
+  footer{background:var(--slate);color:var(--chalk);text-align:center;padding:2.5rem 1.25rem}
+  footer .name{display:block;margin-bottom:.3rem}
+
+  @media (max-width:820px){
+    .board-inner,.sauce .wrap,.visit{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo">Concept website prepared as a proposal for Bubba Q's. Not the restaurant's official site.</div>
+
+<header class="bar">
+  <a class="name" href="#">Bubba Q's</a>
+  <a class="call" href="tel:+17855341300">Call (785) 534-1300</a>
+</header>
+
+<section class="board">
+  <div class="board-inner">
+    <div>
+      <h1>Small-town barbecue</h1>
+      <p class="lede">Smoked by the owner himself on West Main Street in Beloit. Homemade sides and a daily special.</p>
+      <p class="status" id="status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="state">Tuesday to Saturday, 11 to 8</span><span class="sub" id="detail"></span></p>
+    </div>
+    <ul class="menu-board" aria-label="From the smoker">
+      <li><b>Brisket</b><i>smoked</i></li>
+      <li><b>Ribs</b><i>half rack</i></li>
+      <li><b>Pulled pork</b><i>smoked</i></li>
+      <li><b>Chicken fried steak</b><i>a regular</i></li>
+      <li><b>Daily special</b><i>on Facebook</i></li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>Homemade sides</h2>
+  <p class="sub-h">Made in our own kitchen.</p>
+  <div class="sides">
+    <span>Baked beans</span><span>Potato salad</span><span>Coleslaw</span>
+  </div>
+</section>
+
+<section class="sauce">
+  <div class="wrap">
+    <h2>Two sauces on every table</h2>
+    <p>Our homemade barbecue sauce is tomato based and not spicy. Squeeze bottles sit on every table, so you can sauce it the way you like.</p>
+  </div>
+</section>
+
+<section class="wrap specials">
+  <h2>Something different every day</h2>
+  <p>Beef and noodles, pork chop dinners, spaghetti, chicken fried steaks. The daily special changes, and we post it on our Facebook page. Eat in, sit outside, or call ahead for curbside pickup.</p>
+</section>
+
+<section class="wrap" id="visit">
+  <h2>Hours and how to find us</h2>
+  <div class="visit">
+    <table aria-label="Opening hours">
+      <tbody id="hours">
+        <tr data-d="1"><td>Monday</td><td class="shut">Closed</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>11 AM to 8 PM</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>11 AM to 8 PM</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>11 AM to 8 PM</td></tr>
+        <tr data-d="5"><td>Friday</td><td>11 AM to 8 PM</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>11 AM to 8 PM</td></tr>
+        <tr data-d="0"><td>Sunday</td><td class="shut">Call ahead</td></tr>
+      </tbody>
+    </table>
+    <div class="contact">
+      <p><strong>Address</strong>121 W Main St, Beloit, KS 67420</p>
+      <p><strong>Phone</strong><a href="tel:+17855341300">(785) 534-1300</a></p>
+      <p><strong>Email</strong><a href="mailto:jheiman1965@gmail.com">jheiman1965@gmail.com</a></p>
+      <p><strong>Facebook</strong><a href="https://www.facebook.com/p/Bubba-Qs-100057134663305/">Bubba Q's, daily specials</a></p>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Bubba+Q%27s+121+W+Main+St+Beloit+KS"><b>121 W Main St</b>Beloit, KS 67420<em>Open in Google Maps</em></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="name">Bubba Q's</span>
+  121 W Main St, Beloit, Kansas
+</footer>
+<div style="text-align:center;font:13px/1.4 system-ui,sans-serif;color:#666;background:#f4f4f4;padding:10px 16px">Website preview made by Mathias Bl&aelig;del. Not yet the official site of Bubba Q's.</div>
+
+
+<script>
+(function(){
+  var H={2:[660,1200],3:[660,1200],4:[660,1200],5:[660,1200],6:[660,1200]};
+  var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var g=function(t){return parts.find(function(p){return p.type===t}).value};
+    var d={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[g('weekday')];
+    var m=(parseInt(g('hour'),10)%24)*60+parseInt(g('minute'),10);
+    var row=document.querySelector('#hours tr[data-d="'+d+'"]'); if(row) row.className='today';
+    var s=document.getElementById('status'),st=document.getElementById('state'),de=document.getElementById('detail');
+    var t=H[d];
+    if(t&&m>=t[0]&&m<t[1]){st.textContent='Open now';de.textContent='until 8 PM';}
+    else{
+      s.classList.add('closed');st.textContent='Closed right now';
+      if(t&&m<t[0]){de.textContent='opens today at 11 AM';}
+      else{for(var i=1;i<=7;i++){var n=(d+i)%7;if(H[n]){de.textContent='opens '+(i===1?'tomorrow':days[n])+' at 11 AM';break;}}}
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
