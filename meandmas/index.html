@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Me &amp; Ma's Bakery, Concordia, Kansas</title>
+<meta name="description" content="Donuts, homemade biscuits and gravy, nut rolls and hot coffee in Concordia, Kansas. Open Tuesday to Saturday, 6 to 10 AM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --glaze:#F6C3CF; --glaze-deep:#EBA2B4; --choc:#3A2318; --choc-soft:#6B4A3B;
+    --dawn:#CFE2F0; --white:#FFFFFF; --sun:#F3A34A;
+    --serif:'Young Serif', Georgia, serif;
+    --sans:'Nunito Sans', system-ui, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+  body{font-family:var(--sans);color:var(--choc);background:var(--white);font-size:1.0625rem;line-height:1.6}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--choc);outline-offset:3px;border-radius:4px}
+
+  .demo{background:var(--choc);color:#EAD9D0;font-size:.875rem;text-align:center;padding:.5rem 1rem}
+
+  .bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem clamp(1.25rem,4vw,3rem);background:var(--glaze)}
+  .name{font-family:var(--serif);font-size:1.45rem;text-decoration:none;line-height:1.1}
+  .name small{display:block;font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--choc-soft)}
+  .call{background:var(--choc);color:var(--white);text-decoration:none;font-weight:800;padding:.7rem 1.1rem;border-radius:12px;white-space:nowrap}
+  .call:hover{background:var(--choc-soft)}
+
+  /* hero: the morning */
+  .hero{background:var(--glaze);padding:clamp(2rem,6vw,4.5rem) clamp(1.25rem,4vw,3rem) clamp(2.5rem,6vw,4.5rem)}
+  .hero-inner{max-width:1120px;margin:0 auto}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(3.2rem,9vw,7rem);line-height:.95;letter-spacing:-.015em;max-width:12ch}
+  .lede{margin-top:1.25rem;font-size:1.25rem;max-width:42ch;color:var(--choc-soft);font-weight:700}
+
+  .morning{margin-top:clamp(2rem,5vw,3.5rem);background:var(--white);border-radius:24px;padding:1.5rem clamp(1rem,3vw,2rem) 1.25rem;box-shadow:0 0 0 3px var(--choc)}
+  .status{font-weight:800;font-size:1.25rem;display:flex;flex-wrap:wrap;gap:.25rem .75rem;align-items:baseline}
+  .status span{font-weight:400;font-size:1rem;color:var(--choc-soft)}
+  .track{position:relative;margin-top:1.4rem;height:64px;border-radius:14px;background:linear-gradient(90deg,#20304A 0%,#4F6A8F 18%,var(--dawn) 30%,#EAF3FA 60%,#FFFFFF 100%);overflow:hidden}
+  .open{position:absolute;top:0;bottom:0;background:var(--sun);opacity:.92;border-left:3px solid var(--choc);border-right:3px solid var(--choc)}
+  .open b{position:absolute;inset:0;display:grid;place-items:center;font-weight:800;color:var(--choc);font-size:.95rem}
+  .now{position:absolute;top:-6px;bottom:-6px;width:4px;background:var(--choc);border-radius:2px}
+  .now::after{content:"";position:absolute;top:-4px;left:50%;transform:translateX(-50%);width:14px;height:14px;border-radius:50%;background:var(--choc)}
+  .ticks{display:flex;justify-content:space-between;margin-top:.5rem;font-size:.85rem;color:var(--choc-soft);font-variant-numeric:tabular-nums}
+
+  /* counter */
+  .wrap{max-width:1120px;margin:0 auto;padding:clamp(3rem,7vw,5.5rem) clamp(1.25rem,4vw,3rem)}
+  h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4.5vw,3rem);line-height:1.05;margin-bottom:.75rem}
+  .sub{color:var(--choc-soft);max-width:58ch;margin-bottom:2.25rem}
+  .counter{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.25rem}
+  .item{border-radius:20px;padding:1.6rem}
+  .item h3{font-family:var(--serif);font-weight:400;font-size:1.6rem;margin-bottom:.35rem}
+  .item p{color:var(--choc-soft)}
+  .item.donuts{background:var(--glaze);grid-row:span 2}
+  .item.donuts h3{font-size:2.3rem}
+  .item.biscuits{background:var(--dawn)}
+  .item.rolls{background:#FBE3C4}
+  .item.coffee{background:var(--choc);color:var(--white);grid-column:span 2}
+  .item.coffee p{color:#E6D6CD}
+  .tip{margin-top:1.75rem;font-weight:700}
+
+  .hangout{background:var(--dawn)}
+  .hangout p{max-width:58ch;font-size:1.15rem}
+
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+  table{width:100%;border-collapse:collapse}
+  td{padding:.7rem 0;border-bottom:1px solid #EBDDD7}
+  td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+  td.shut{color:#A08A80}
+  tr.today td{font-weight:800}
+  .contact p{margin-bottom:1rem}
+  .contact strong{display:block;font-size:.9rem;color:var(--choc-soft)}
+  .map{margin-top:1.25rem;border-radius:18px;padding:1.5rem;display:flex;gap:1.1rem;align-items:center;text-decoration:none;background:var(--dawn);box-shadow:0 0 0 3px var(--choc)}
+  .map:hover{background:#BCD6EA}
+  .map b{display:block;font-family:var(--serif);font-weight:400;font-size:1.4rem}
+  .map em{display:block;margin-top:.4rem;font-style:normal;font-weight:800;text-decoration:underline}
+  .pin{flex:none;width:44px;height:44px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--choc);position:relative}
+  .pin::after{content:"";position:absolute;inset:14px;border-radius:50%;background:var(--glaze)}
+
+  footer{background:var(--glaze);text-align:center;padding:2.5rem 1.25rem;font-weight:700}
+  footer .name{display:block;margin-bottom:.3rem}
+
+  @media (max-width:820px){
+    .counter{grid-template-columns:1fr}
+    .item.donuts{grid-row:auto}
+    .item.coffee{grid-column:auto}
+    .visit{grid-template-columns:1fr}
+    .track{height:56px}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo">Concept website prepared as a proposal for Me &amp; Ma's Bakery. Not the bakery's official site.</div>
+
+<header class="bar">
+  <a class="name" href="#">Me &amp; Ma's Bakery<small>Featuring Daylight Donuts, Concordia, Kansas</small></a>
+  <a class="call" href="tel:+17858185055">Call (785) 818-5055</a>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <h1>Get here early.</h1>
+    <p class="lede">Donuts, homemade biscuits and gravy, nut rolls and hot coffee. We open at 6 and the donuts go fast.</p>
+
+    <div class="morning" aria-live="polite">
+      <p class="status"><strong id="state">Tuesday to Saturday, 6 to 10 AM</strong><span id="detail">Closed Sunday and Monday</span></p>
+      <div class="track" id="track" aria-hidden="true">
+        <div class="open" id="open"><b>Open 6 to 10</b></div>
+        <div class="now" id="now" hidden></div>
+      </div>
+      <div class="ticks" aria-hidden="true"><span>4 AM</span><span>6</span><span>8</span><span>10</span><span>Noon</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="counter">
+  <h2>On the counter</h2>
+  <p class="sub">Everything here is what people come back for.</p>
+  <div class="counter">
+    <div class="item donuts">
+      <h3>Donuts</h3>
+      <p>A display case full of them, every variety we make that morning. When they're gone, they're gone.</p>
+    </div>
+    <div class="item biscuits">
+      <h3>Biscuits and gravy</h3>
+      <p>Homemade. Not canned, not frozen. With plenty of sausage gravy.</p>
+    </div>
+    <div class="item rolls">
+      <h3>Nut rolls</h3>
+      <p>A favorite with our regulars.</p>
+    </div>
+    <div class="item coffee">
+      <h3>Hot coffee</h3>
+      <p>Always on. Pull up a chair and stay a while.</p>
+    </div>
+  </div>
+  <p class="tip">Coming later in the morning? Call (785) 818-5055 to hear what's left.</p>
+</section>
+
+<section class="hangout">
+  <div class="wrap">
+    <h2>Concordia's morning coffee spot</h2>
+    <p>Most mornings you'll find locals at the tables, trading stories over coffee and a plate of biscuits and gravy. Come in, sit down, and you'll feel right at home.</p>
+  </div>
+</section>
+
+<section class="wrap" id="visit">
+  <h2>Hours and how to find us</h2>
+  <div class="visit">
+    <table aria-label="Opening hours">
+      <tbody id="hours">
+        <tr data-d="1"><td>Monday</td><td class="shut">Closed</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>6 to 10 AM</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>6 to 10 AM</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>6 to 10 AM</td></tr>
+        <tr data-d="5"><td>Friday</td><td>6 to 10 AM</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>6 to 10 AM</td></tr>
+        <tr data-d="0"><td>Sunday</td><td class="shut">Closed</td></tr>
+      </tbody>
+    </table>
+    <div class="contact">
+      <p><strong>Address</strong>134 W 6th St, Concordia, KS 66901</p>
+      <p><strong>Phone</strong><a href="tel:+17858185055">(785) 818-5055</a></p>
+      <p><strong>Email</strong><a href="mailto:meandmasbakery@gmail.com">meandmasbakery@gmail.com</a></p>
+      <p><strong>Facebook</strong><a href="https://www.facebook.com/meandmasbakery">Me &amp; Ma's Bakery featuring Daylight Donuts</a></p>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Me+%26+Ma%27s+Bakery+134+W+6th+St+Concordia+KS"><span class="pin" aria-hidden="true"></span><span><b>134 W 6th St</b>Concordia, KS 66901<em>Open in Google Maps</em></span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="name">Me &amp; Ma's Bakery</span>
+  134 W 6th St, Concordia, Kansas
+</footer>
+<div style="text-align:center;font:13px/1.4 system-ui,sans-serif;color:#666;background:#f4f4f4;padding:10px 16px">Website preview made by Mathias Bl&aelig;del. Not yet the official site of Me &amp; Ma's Bakery.</div>
+
+
+<script>
+(function(){
+  var START=240, END=720, OPEN=360, CLOSE=600; // minutes: track 4 AM to noon, open 6 to 10
+  var openDays={2:1,3:1,4:1,5:1,6:1};
+  var pct=function(m){return (m-START)/(END-START)*100;};
+  var o=document.getElementById('open');
+  o.style.left=pct(OPEN)+'%'; o.style.width=(pct(CLOSE)-pct(OPEN))+'%';
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var g=function(t){return parts.find(function(p){return p.type===t}).value};
+    var d={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[g('weekday')];
+    var m=(parseInt(g('hour'),10)%24)*60+parseInt(g('minute'),10);
+    var row=document.querySelector('#hours tr[data-d="'+d+'"]'); if(row) row.className='today';
+    var st=document.getElementById('state'), de=document.getElementById('detail');
+    if(m>=START&&m<=END){var n=document.getElementById('now');n.hidden=false;n.style.left='calc('+pct(m)+'% - 2px)';}
+    var nextOpen=function(){for(var i=1;i<=7;i++){var nd=(d+i)%7;if(openDays[nd])return i===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][nd];}};
+    var dur=function(x){var h=Math.floor(x/60),mm=x%60;return (h?h+' h ':'')+mm+' min';};
+    if(openDays[d]&&m>=OPEN&&m<CLOSE){st.textContent='Open now';de.textContent=dur(CLOSE-m)+' left today. Donuts may sell out before then.';}
+    else if(openDays[d]&&m<OPEN){st.textContent='Opening soon';de.textContent='Doors open in '+dur(OPEN-m)+', at 6 AM.';}
+    else{st.textContent='Closed right now';de.textContent='We open '+nextOpen()+' at 6 AM.';}
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
