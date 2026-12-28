@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>K-18 Caf&eacute;, Lucas, Kansas</title>
+<meta name="description" content="Home cooking on Highway 18 in Lucas, Kansas. Breakfast all day, chicken fried steak, burgers and homemade pie. Open 6 AM to 10 PM every day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#C8202F;--deep:#7E111B;--teal:#2A9D8F;--paper:#FFF9EF;--ink:#1D1A18;--slab:'Alfa Slab One',Georgia,serif;--sans:'Rubik',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:1.0625rem;line-height:1.6}
+a{color:inherit}:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:3px}
+.demo{background:var(--ink);color:#DDD6CC;font-size:.875rem;text-align:center;padding:.5rem 1rem}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem clamp(1.25rem,4vw,3rem);background:var(--deep);color:#fff}
+.name{font-family:var(--slab);font-size:1.5rem;text-decoration:none;color:#fff}
+.call{background:#fff;color:var(--deep);text-decoration:none;font-weight:800;padding:.7rem 1.1rem;border-radius:8px;white-space:nowrap}
+.hero{background:var(--red);color:#fff;padding:clamp(2.5rem,7vw,5rem) clamp(1.25rem,4vw,3rem);background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.06) 0 40px,transparent 40px 80px)}
+.hero-in{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+h1{font-family:var(--slab);font-weight:400;font-size:clamp(2.8rem,8vw,6rem);line-height:.98}
+.lede{margin-top:1.2rem;font-size:1.25rem;max-width:36ch;color:#FFE3E0}
+.status{margin-top:1.6rem;display:inline-flex;gap:.6rem;align-items:center;font-weight:800;background:rgba(0,0,0,.2);padding:.6rem 1rem;border-radius:8px}
+.status .dot{width:.75rem;height:.75rem;border-radius:50%;background:#8FF0B8}.status.closed .dot{background:#C7B9B5}.status .sub{font-weight:400;color:#FFD9D5}
+.ticket{background:var(--paper);color:var(--ink);border-radius:10px;padding:1.4rem 1.6rem;box-shadow:0 14px 0 var(--deep);transform:rotate(1.5deg)}
+.ticket h3{font-family:var(--slab);font-weight:400;font-size:1.3rem;color:var(--red);margin-bottom:.6rem}
+.ticket li{list-style:none;display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;border-bottom:2px dashed #E4D6C5;font-weight:600}
+.ticket li i{font-style:normal;color:var(--teal);font-weight:400}
+.wrap{max-width:1120px;margin:0 auto;padding:clamp(3rem,7vw,5.5rem) clamp(1.25rem,4vw,3rem)}
+h2{font-family:var(--slab);font-weight:400;font-size:clamp(2rem,4.5vw,3rem);line-height:1.05;margin-bottom:.8rem;color:var(--deep)}
+.pills{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.pills span{background:#fff;border:2px solid var(--ink);border-radius:999px;padding:.5rem 1.05rem;font-weight:600}
+.tip{background:var(--teal);color:#fff}.tip .wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem 3rem;align-items:center}
+.tip h2{color:#fff}.tip p{font-size:1.15rem;max-width:44ch}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+table{width:100%;border-collapse:collapse}td{padding:.7rem 0;border-bottom:1px solid #E6D9C8}
+td:last-child{text-align:right;font-variant-numeric:tabular-nums}tr.today td{font-weight:800}
+.contact p{margin-bottom:1rem}.contact strong{display:block;font-size:.9rem;color:#6E6259}
+.map{margin-top:1.25rem;display:block;text-decoration:none;background:var(--deep);color:#fff;border-radius:10px;padding:1.4rem}
+.map b{display:block;font-family:var(--slab);font-weight:400;font-size:1.4rem}.map em{display:block;margin-top:.4rem;font-style:normal;font-weight:800;text-decoration:underline}
+footer{background:var(--deep);color:#fff;text-align:center;padding:2.5rem 1.25rem}footer .name{display:block;margin-bottom:.3rem}
+@media (max-width:820px){.hero-in,.tip .wrap,.visit{grid-template-columns:1fr}.ticket{transform:none}}
+</style></head><body>
+<div class="demo">Concept website prepared as a proposal for K-18 Caf&eacute;. Not the caf&eacute;'s official site.</div>
+<header class="bar"><a class="name" href="#">K-18 Caf&eacute;</a><a class="call" href="tel:+17855256262">Call (785) 525-6262</a></header>
+<section class="hero"><div class="hero-in"><div>
+<h1>Breakfast all day on Highway 18</h1>
+<p class="lede">Home cooking in Lucas, Kansas, from 6 in the morning to 10 at night, every day of the week.</p>
+<p class="status" id="status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="state">Open every day, 6 AM to 10 PM</span><span class="sub" id="detail"></span></p>
+</div>
+<div class="ticket"><h3>The regulars</h3><ul>
+<li>Chicken fried steak <i>white pepper gravy</i></li>
+<li>Biscuits and gravy <i>all day</i></li>
+<li>8 oz KC strip <i>dinner</i></li>
+<li>Jumbo burger basket <i>with fries</i></li>
+<li>Hot beef sandwich <i>homemade bread</i></li>
+</ul></div></div></section>
+<section class="wrap"><h2>Made here</h2><p>The bread, the cinnamon rolls and the pie come out of our own kitchen.</p>
+<div class="pills"><span>Homemade cinnamon roll</span><span>Homemade pie</span><span>Pie &agrave; la mode</span><span>Potato salad</span><span>BLT on homemade bread</span><span>K-18 Special</span></div></section>
+<section class="tip"><div class="wrap"><h2>Ask for the turtle pancake</h2><p>It isn't on the printed menu, but the kitchen will make it. Pancakes are served until 10 AM. Everything else on the breakfast menu runs all day.</p></div></section>
+<section class="wrap" id="visit"><h2>Hours and how to find us</h2><div class="visit">
+<table aria-label="Opening hours"><tbody id="hours">
+<tr data-d="1"><td>Monday</td><td>6 AM to 10 PM</td></tr><tr data-d="2"><td>Tuesday</td><td>6 AM to 10 PM</td></tr>
+<tr data-d="3"><td>Wednesday</td><td>6 AM to 10 PM</td></tr><tr data-d="4"><td>Thursday</td><td>6 AM to 10 PM</td></tr>
+<tr data-d="5"><td>Friday</td><td>6 AM to 10 PM</td></tr><tr data-d="6"><td>Saturday</td><td>6 AM to 10 PM</td></tr>
+<tr data-d="0"><td>Sunday</td><td>6 AM to 10 PM</td></tr></tbody></table>
+<div class="contact">
+<p><strong>Address</strong>5495 KS-18, Lucas, KS 67648</p>
+<p><strong>Phone</strong><a href="tel:+17855256262">(785) 525-6262</a></p>
+<p><strong>Facebook</strong><a href="https://www.facebook.com/100063704403508">K18 Caf&eacute;</a></p>
+<a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=K-18+Cafe+5495+KS-18+Lucas+KS"><b>5495 KS-18</b>Lucas, KS 67648<em>Open in Google Maps</em></a>
+</div></div></section>
+<footer><span class="name">K-18 Caf&eacute;</span>5495 Highway 18, Lucas, Kansas</footer>
+<div style="text-align:center;font:13px/1.4 system-ui,sans-serif;color:#666;background:#f4f4f4;padding:10px 16px">Website preview made by Mathias Bl&aelig;del. Not yet the official site of K-18 Caf&eacute;.</div>
+
+<script>
+(function(){
+  var H={0:[360,1320],1:[360,1320],2:[360,1320],3:[360,1320],4:[360,1320],5:[360,1320],6:[360,1320]}, days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  function f(x){var h=Math.floor(x/60),m=x%60,ap=h>=12?'PM':'AM';h=h%12||12;return h+(m?':'+(m<10?'0':'')+m:'')+' '+ap;}
+  try{
+    var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var g=function(t){return p.find(function(x){return x.type===t}).value};
+    var d={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[g('weekday')];
+    var m=(parseInt(g('hour'),10)%24)*60+parseInt(g('minute'),10);
+    var row=document.querySelector('#hours tr[data-d="'+d+'"]'); if(row) row.className='today';
+    var s=document.getElementById('status'),st=document.getElementById('state'),de=document.getElementById('detail'),t=H[d];
+    if(t&&m>=t[0]&&m<t[1]){st.textContent='Open now';de.textContent='until '+f(t[1]);}
+    else{s.classList.add('closed');st.textContent='Closed right now';
+      if(t&&m<t[0]){de.textContent='opens today at '+f(t[0]);}
+      else{for(var i=1;i<=7;i++){var n=(d+i)%7;if(H[n]){de.textContent='opens '+(i===1?'tomorrow':days[n])+' at '+f(H[n][0]);break;}}}}
+  }catch(e){}
+})();
+</script>
+</body></html>
